@@ -12,3 +12,4 @@ C:\Users\onlyj\Documents\netTestCSharp\obj\Debug\net8.0\refint\netTestCSharp.dll
 C:\Users\onlyj\Documents\netTestCSharp\obj\Debug\net8.0\netTestCSharp.pdb
 C:\Users\onlyj\Documents\netTestCSharp\obj\Debug\net8.0\netTestCSharp.genruntimeconfig.cache
 C:\Users\onlyj\Documents\netTestCSharp\obj\Debug\net8.0\ref\netTestCSharp.dll
+C:\Users\onlyj\Documents\netTestCSharp\obj\Debug\net8.0\netTestCSharp.sourcelink.json

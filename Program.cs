@@ -6,7 +6,7 @@ using System.Text;
 class netTestCSharp
 {
     private const int port = 11000;
-    private static IPAddress broadcast = IPAddress.Parse("127.0.0.1");
+    private static IPAddress serverIP = IPAddress.Parse("192.168.178.141");
     
     static void Main(string[] args)
     {
@@ -33,7 +33,7 @@ class netTestCSharp
         Console.WriteLine("\nServer is starting...");
         
         UdpClient listener = new UdpClient(port);
-        IPEndPoint groupEP = new IPEndPoint(IPAddress.IPv6Any, port);
+        IPEndPoint groupEP = new IPEndPoint(serverIP, port);
 
         try
         {
@@ -65,7 +65,7 @@ class netTestCSharp
 
         string testString = "Hello World!";
         byte[] sendbuf = Encoding.ASCII.GetBytes(testString);
-        IPEndPoint ep = new IPEndPoint(broadcast, port);
+        IPEndPoint ep = new IPEndPoint(serverIP, port);
 
         s.SendTo(sendbuf, ep);
 
