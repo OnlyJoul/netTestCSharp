@@ -1,0 +1,14 @@
+C:\Users\onlyj\Documents\netTestCSharp\bin\Debug\net8.0\netTestCSharp.exe
+C:\Users\onlyj\Documents\netTestCSharp\bin\Debug\net8.0\netTestCSharp.deps.json
+C:\Users\onlyj\Documents\netTestCSharp\bin\Debug\net8.0\netTestCSharp.runtimeconfig.json
+C:\Users\onlyj\Documents\netTestCSharp\bin\Debug\net8.0\netTestCSharp.dll
+C:\Users\onlyj\Documents\netTestCSharp\bin\Debug\net8.0\netTestCSharp.pdb
+C:\Users\onlyj\Documents\netTestCSharp\obj\Debug\net8.0\netTestCSharp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\onlyj\Documents\netTestCSharp\obj\Debug\net8.0\netTestCSharp.AssemblyInfoInputs.cache
+C:\Users\onlyj\Documents\netTestCSharp\obj\Debug\net8.0\netTestCSharp.AssemblyInfo.cs
+C:\Users\onlyj\Documents\netTestCSharp\obj\Debug\net8.0\netTestCSharp.csproj.CoreCompileInputs.cache
+C:\Users\onlyj\Documents\netTestCSharp\obj\Debug\net8.0\netTestCSharp.dll
+C:\Users\onlyj\Documents\netTestCSharp\obj\Debug\net8.0\refint\netTestCSharp.dll
+C:\Users\onlyj\Documents\netTestCSharp\obj\Debug\net8.0\netTestCSharp.pdb
+C:\Users\onlyj\Documents\netTestCSharp\obj\Debug\net8.0\netTestCSharp.genruntimeconfig.cache
+C:\Users\onlyj\Documents\netTestCSharp\obj\Debug\net8.0\ref\netTestCSharp.dll
