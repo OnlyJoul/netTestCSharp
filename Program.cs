@@ -5,8 +5,8 @@ using System.Text;
 
 class netTestCSharp
 {
-    private const int port = 11000;
-    private static IPAddress serverIP = IPAddress.Parse("192.168.178.141");
+    private const int port = 8888;
+    private static IPAddress serverIP = IPAddress.Parse("217.154.251.173");
     
     static void Main(string[] args)
     {
